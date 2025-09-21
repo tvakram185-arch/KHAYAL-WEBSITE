@@ -1,0 +1,112 @@
+/* إعدادات عامة */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #fdf8f4;
+  color: #4a3f35;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* رأس الصفحة */
+header.main-header {
+  background-color: #e8dcd1;
+  padding: 30px 15px;
+  border-bottom: 2px solid #d1c4b2;
+}
+
+.brand-title {
+  font-size: 36px;
+  margin: 0;
+  color: #7a5c4b;
+}
+
+.brand-subtitle {
+  font-size: 18px;
+  margin-top: 10px;
+  color: #5a4a42;
+}
+
+/* قسم "عن خيال" */
+.about {
+  padding: 20px;
+  background-color: #fff8f2;
+}
+
+.about h2 {
+  font-size: 24px;
+  color: #6b4f3f;
+}
+
+.about p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* قسم المنتجات */
+.products {
+  padding: 30px 10px;
+  background-color: #fef6ee;
+}
+
+.products h2 {
+  font-size: 24px;
+  color: #6b4f3f;
+  margin-bottom: 20px;
+}
+
+.product {
+  margin-bottom: 30px;
+}
+
+.product img {
+  width: 220px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.product h3 {
+  font-size: 20px;
+  margin-top: 10px;
+  color: #7a5c4b;
+}
+
+.product p {
+  font-size: 15px;
+  color: #5a4a42;
+}
+
+/* قسم من نحن */
+.about-us {
+  padding: 25px;
+  background-color: #fff3e9;
+}
+
+.about-us h2 {
+  font-size: 24px;
+  color: #6b4f3f;
+}
+
+.about-us p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* فقرة صنع في الإمارات */
+.made-in-uae {
+  font-size: 16px;
+  color: #5a4a42;
+  font-style: italic;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* التذييل */
+footer {
+  background-color: #e8dcd1;
+  padding: 15px;
+  font-size: 14px;
+  color: #4a3f35;
+  border-top: 1px solid #d1c4b2;
+}
